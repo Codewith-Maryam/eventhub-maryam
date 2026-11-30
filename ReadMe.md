@@ -1,12 +1,12 @@
 # EventHub
 
-## About Me
+# About Me
 Name:Maryam Ameen
 
-## Project Description
+# Project Description
 EventHub is an event booking application developed as part of my Frontend Engineering Internship at DotTech Software (Pvt) Ltd.
 
-## My Goals for This Month
+# Goals for This Month
 - Improve my HTML and CSS skills without using AI
 - Understand JavaScript fundamentals.
 - Learn how to build responsive web pages.
@@ -15,7 +15,7 @@ EventHub is an event booking application developed as part of my Frontend Engine
 - Understand and write clean, organised code.
 - Build and deploy the EventHub application.
 
-## Technologies
+# Technologies
 - HTML
 - CSS
 - JavaScript
@@ -26,24 +26,6 @@ EventHub is an event booking application developed as part of my Frontend Engine
 - Tailwind CSS
 - Next.js
 
-### Run the Project
-
-1. Clone the repository.
-2. Open the project folder in VS Code.
-
-
-```bash
-npm install
-```
-
-4. Start the development server:
-
-```bash
-npm run dev
-```
-
-5. Open the local URL shown in the terminal.
-
-## Internship
+# Internship
 DotTech Software (Pvt) Ltd
 
