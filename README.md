@@ -22,7 +22,7 @@ Tools Required:
 
 # Project Setup:
 
-1. Install Node.js LTS .
+1. Install Node.js Lts .
 2. Open the project in VS Code.
 3. Install project dependencies using `npm install`.
 4. Start the development server using `npm run dev`.
