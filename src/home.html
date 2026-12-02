@@ -4,27 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel ="stylesheet" href ="style.css">
-    <title>EventHub</title>
+    <title>EventHub-Home</title>
 </head>
 <body>
     <header>
-        <div>
+        <div class="header-logo">
             <h1 class="logo">EventHub</h1>
         </div>
-    <nav>
+    <nav class="navbar">
         <ul>
-        <li><a href="#">Events</a></li>
+        <li><a href="Events.html">Events</a></li>
         <li><a href="#">MyBookings</a></li>
         <li><a href="#">Favourites</a></li>
         </ul>
     </nav>
     </header>
     <main>
-    <section>
-    <div>
-        <p>WORKSHOPS.CONCERTS.MEETUPS ACROSS SRILANKA</p> 
+    <section clsaa="hero">
+        <p class="hero-subtitle">WORKSHOPS.CONCERTS.MEETUPS ACROSS SRILANKA</p> 
         <h2>Find Something worth showing up for this weekend.</h2> 
-        <p>Browse local events ,save the ones you like and book a seat in under a minute. </p> 
+        <p class="hero-desc">Browse local events ,save the ones you like and book a seat in under a minute. </p> 
 
         <form >
             <input type="text" placeholder="Search by event, venue or city" aria-label="Search events">
@@ -34,44 +33,43 @@
             </select>
             <button type="submit">Find events</button>
         </form>
-    </div>
     </section>
 
-    <section>
+    <section class="categories-section">
     <h2>Browse by category</h2>
-    <div>
-    <div>
-            <span>Tech</span>
-            <span>12 events</span>
-    </div>
-    <div>
-            <span>Music</span>
-            <span>8 events</span>
+    <div class="categories-grid">
+        <div class="category-card-tech">
+            <span class="cat-name">Tech</span>
+            <span class="cat-count">12 events</span>
         </div>
-        <div>
-            <span>Workshops</span>
-            <span>15 events</span>
+        <div class="category-card-music">
+            <span class="cat-name">Music</span>
+            <span class="cat-count">8 events</span>
+        </div>
+        <div class="category-card-workshop">
+            <span class="cat-name">Workshops</span>
+            <span class="cat-count">15 events</span>
        </div>
-        <div>
-            <span>Business</span>
-            <span>6 events</span>
+        <div class="category-card-business">
+            <span class="cat-name">Business</span>
+            <span class="cat-count">6 events</span>
         </div>
-        <div>
-            <span>Food</span>
-            <span>9 events</span>
+        <div class="category-card-food">
+            <span class="cat-name">Food</span>
+            <span class="cat-count">9 events</span>
        </div>
     </div>
 </section>
 
-<section>
-    <div>
+<section class="event-section">
+    <div class="section-header">
         <h2>Coming up this month</h2>
         <a href="#">See all events &rarr;</a>
     </div>
 
-    <div>
-        <article>
-            <div>
+    <div class="event-grid">
+        <article class="event-card">
+            <div class="card-top bg-tech">
                 <span>Tech</span>
                 <button></button>
             </div>
@@ -86,8 +84,8 @@
             </div>
         </article>
 
-        <article>
-            <div>
+        <article class="event-card">
+            <div class="card-top bg-workshop">
                 <span>Workshop</span>
                 <button></button>
             </div>
@@ -102,8 +100,8 @@
             </div>
         </article>
 
-        <article>
-            <div>
+        <article class="event-card">
+            <div class="card-top bg-music">
                 <span>Music</span>
                 <button></button>
             </div>
@@ -118,8 +116,8 @@
             </div>
         </article>
 
-        <article>
-            <div>
+        <article class="event-card">
+            <div class="card-top bg-business">
                 <span>Business</span>
                 <button></button>
             </div>
@@ -134,8 +132,8 @@
             </div>
         </article>
 
-        <article>
-            <div>
+        <article class="event-card">
+            <div class="card-top bg-workshop">
                 <span>Workshop</span>
                 <button></button>
             </div>
@@ -150,8 +148,8 @@
             </div>
         </article>
 
-        <article>
-            <div>
+        <article class="event-card">
+            <div class="card-top bg-food">
                 <span>Food</span>
                 <button></button>
             </div>
@@ -184,5 +182,4 @@
         <p>&copy;2026 EventHub. A DotTech Siftware Training project</p>
     </footer>
 </body>
-
 </html>
