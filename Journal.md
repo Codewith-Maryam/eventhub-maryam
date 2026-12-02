@@ -28,3 +28,40 @@ I hope to improve my frontend development skills, learn new technologies and bec
 
 # My Worries
 I am worried about making mistakes, facing difficult coding problems, and not knowing some basic things. Sometimes, I may need extra time to understand new concepts. However, I will keep practising, ask questions when I need help, and improve my skills step by step.
+
+
+# Day 2
+
+# Learned
+- Studied HTML basics.
+- Studied Git and GitHub basics.
+- Learned about Git branching.
+- Get the HTML and git notes.
+- Created "home.html" and "Events.html".
+- Created a Pull Request.
+
+# Confused About
+- confused about git branching 
+
+# Tommorrow i will 
+- Study about css casecade and box modeling.
+
+
+
+# Day 3 
+
+# Learned 
+
+- Learned about CSS variables (tokens)
+- Practised using color and typography variables.
+- Learned about CSS selectors and properties.
+- Learned how CSS padding, margins, and borders affect layouts.
+- I set up my design tokens in the :root using the codes from the Style Guide 
+
+# Confused About 
+- I had some bugs to fix
+
+
+# My Expectation 
+-  Need to improve my understanding of CSS Grid and responsive layouts.
+- want to improve css knowledge more.
