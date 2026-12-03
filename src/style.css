@@ -168,7 +168,7 @@ header{
 .bg-business { background-color: #E2E8F0; }
 .bg-food { background-color: #FCE7F3; }
 
-.events-section {
+.event-section {
     padding: 0 48px 48px 48px;
 }
 .section-header {
@@ -182,10 +182,90 @@ header{
     font-weight: 600;
     font-size: 14px;
 }
-.events-grid {
+.event-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
+}
+
+
+/*for event card*/
+
+.event-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden; 
+    display: flex;
+    flex-direction: column;
+    max-width: 550px;
+    transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+}
+.event-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+.card-top {
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    height: 100px;
+}
+.badge {
+    font-size: var(--font-size-caption);
+    font-weight: 600;
+    color: var(--ink-900);
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+.heart-btn {
+    background: white;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: var(--ink-600);
+}
+.card-bottom {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.event-date {
+    font-size: var(--font-size-caption);
+    color: var(--primary-600);
+    font-weight: 600;
+    margin: 0;
+}
+.event-card h3 {
+    font-size: var(--font-size-title);
+    margin: 0;
+}
+.event-location {
+    font-size: var(--font-size-body-medium);
+    color: var(--ink-600);
+    margin: 0;
+}
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+}
+.price {
+    font-weight: 700;
+    font-size: var(--font-size-body-medium);
+}
+.seats {
+    font-size: var(--font-size-caption);
+    color: var(--ink-600);
 }
 
 footer {

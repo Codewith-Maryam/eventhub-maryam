@@ -61,7 +61,15 @@ I am worried about making mistakes, facing difficult coding problems, and not kn
 # Confused About 
 - I had some bugs to fix
 
-
 # My Expectation 
 -  Need to improve my understanding of CSS Grid and responsive layouts.
 - want to improve css knowledge more.
+
+# Day 4
+# Learned
+- Learned about CSS Flexbox and CSS Grid. 
+- how to make responsive event list grid. 
+- create a event card using CSS.
+- Fixed several HTML class naming issues so my CSS would apply correctly.
+
+
