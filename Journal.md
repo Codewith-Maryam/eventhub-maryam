@@ -72,4 +72,10 @@ I am worried about making mistakes, facing difficult coding problems, and not kn
 - create a event card using CSS.
 - Fixed several HTML class naming issues so my CSS would apply correctly.
 
+# Day 5
+# Learned
+- Learned about Responsive design.
+- learned about accessibility of everything.
+- Understood what media queries (@media) are..
+- Created responsive design.
 

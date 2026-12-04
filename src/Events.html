@@ -22,6 +22,8 @@
     </header>
 
     <main class="event-page-main">
+       
+    <section class="categories-section">
         <div class="page-header">
         <h1>All events</h1>
         <p>Workshops, concerts and meetups happening across Sri Lanka.</p>
@@ -31,7 +33,7 @@
             <label>Search </label>
             <input type="text" placeholder="Search events"></label>
             </div>
-            <div>
+            <div class="filter-group">
             <label>Category</label> 
                 <select>
                     <option>All categories</option>
@@ -55,15 +57,14 @@
         </div>
         </form>
 
-        <div>
-            <p>
-                <strong>9 events found</strong>
-            </p>
-            <label>Sort by 
+        <div class="event-header">
+            <p><strong>9 events found</strong></p>
+            <div class="sort-group">
+            <label>Sort by </label>
                 <select>
                     <option>Date: soonest</option>
-                </select>
-            </label>
+                </select>  
+            </div> 
         </div>
 
     
@@ -210,10 +211,10 @@
             </div>
         </article>
     </div>
+</section>
 
-
-         <nav>
-            <button>1</button>
+         <nav class="pagination">
+            <button class="active">1</button>
             <button>2</button>
             <button>Next &rarr;</button>
         </nav>
