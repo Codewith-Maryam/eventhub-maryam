@@ -79,3 +79,14 @@ I am worried about making mistakes, facing difficult coding problems, and not kn
 - Understood what media queries (@media) are..
 - Created responsive design.
 
+# Day 6
+# Learned 
+- Studied JavaScript variables and dynamic typing.
+- Learned about JavaScript data types.
+- Studied Number, BigInt, String, Boolean, Null, Undefined, Object, and Symbol.
+- Learned how to use the typeof operator.
+- Practised understanding JavaScript examples.
+- studied operators, functions, scope, and closures.
+- created a file as exmaple.js to build these functions.
+- Build formatDate(), formatPrice(), seatsLeft() functions.
+
