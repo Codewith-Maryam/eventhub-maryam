@@ -90,3 +90,14 @@ I am worried about making mistakes, facing difficult coding problems, and not kn
 - created a file as exmaple.js to build these functions.
 - Build formatDate(), formatPrice(), seatsLeft() functions.
 
+
+# DAY 7
+# Learned 
+- Learned what destructuring assignment.
+- Studied array methods.
+- Learned how to assign array values to variables.
+- Learned how to use destructuring with split().
+- Learned how to swap variable values using destructuring.
+- Learned about splice() and slice, concat,filter,map,reverse and sort.
+- Understood that destructuring does not modify the original array.
+

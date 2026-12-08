@@ -50,3 +50,24 @@ console.log(seatsLeft(80, 32));
 
 console.log("Testing formatDate:");
 console.log(formatDate("2026-12-12T18:00:00+05:30")); 
+
+
+const events = [
+    { id: 1, title: "React Colombo Meetup", category: "Tech", city: "Colombo", price: 1500 },
+    { id: 2, title: "Galle Fort Photo Walk", category: "Workshop", city: "Galle", price: 2500 },
+    { id: 3, title: "Kandy Drummers Live", category: "Music", city: "Kandy", price: 3000 },
+    { id: 4, title: "Node.js Study Group", category: "Tech", city: "Colombo", price: 0 },
+    { id: 5, title: "Jaffna Food Festival", category: "Food", city: "Jaffna", price: 500 }
+];
+
+function filterEvents(category) {
+    return events.filter(function(event) {
+        if (event.category === category) {
+            return true;
+        } else {
+            return false;
+        }
+    });
+}
+console.log(filterEvents("Tech"));
+
