@@ -28,3 +28,76 @@ I hope to improve my frontend development skills, learn new technologies and bec
 
 # My Worries
 I am worried about making mistakes, facing difficult coding problems, and not knowing some basic things. Sometimes, I may need extra time to understand new concepts. However, I will keep practising, ask questions when I need help, and improve my skills step by step.
+
+
+# Day 2
+
+# Learned
+- Studied HTML basics.
+- Studied Git and GitHub basics.
+- Learned about Git branching.
+- Get the HTML and git notes.
+- Created "home.html" and "Events.html".
+- Created a Pull Request.
+
+# Confused About
+- confused about git branching 
+
+# Tommorrow i will 
+- Study about css casecade and box modeling.
+
+
+
+# Day 3 
+
+# Learned 
+
+- Learned about CSS variables (tokens)
+- Practised using color and typography variables.
+- Learned about CSS selectors and properties.
+- Learned how CSS padding, margins, and borders affect layouts.
+- I set up my design tokens in the :root using the codes from the Style Guide 
+
+# Confused About 
+- I had some bugs to fix
+
+# My Expectation 
+-  Need to improve my understanding of CSS Grid and responsive layouts.
+- want to improve css knowledge more.
+
+# Day 4
+# Learned
+- Learned about CSS Flexbox and CSS Grid. 
+- how to make responsive event list grid. 
+- create a event card using CSS.
+- Fixed several HTML class naming issues so my CSS would apply correctly.
+
+# Day 5
+# Learned
+- Learned about Responsive design.
+- learned about accessibility of everything.
+- Understood what media queries (@media) are..
+- Created responsive design.
+
+# Day 6
+# Learned 
+- Studied JavaScript variables and dynamic typing.
+- Learned about JavaScript data types.
+- Studied Number, BigInt, String, Boolean, Null, Undefined, Object, and Symbol.
+- Learned how to use the typeof operator.
+- Practised understanding JavaScript examples.
+- studied operators, functions, scope, and closures.
+- created a file as exmaple.js to build these functions.
+- Build formatDate(), formatPrice(), seatsLeft() functions.
+
+
+# DAY 7
+# Learned 
+- Learned what destructuring assignment.
+- Studied array methods.
+- Learned how to assign array values to variables.
+- Learned how to use destructuring with split().
+- Learned how to swap variable values using destructuring.
+- Learned about splice() and slice, concat,filter,map,reverse and sort.
+- Understood that destructuring does not modify the original array.
+
