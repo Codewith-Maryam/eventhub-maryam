@@ -101,3 +101,11 @@ I am worried about making mistakes, facing difficult coding problems, and not kn
 - Learned about splice() and slice, concat,filter,map,reverse and sort.
 - Understood that destructuring does not modify the original array.
 
+# DAY 8
+# Learned 
+- Studied about DOM and Javascript events,forms. 
+- Created the db.json file with 20 events 
+- and set up json-server.
+- Added the "api" script to package.json and ran the server successfully.
+- Created api.js with three function: getEvents.
+- Rendered the events dynamically onto the Events.html page using JavaScript. 

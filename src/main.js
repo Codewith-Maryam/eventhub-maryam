@@ -1,60 +1,44 @@
 import './style.css'
-import heroImg from './assets/hero.png'
-import javascriptLogo from './assets/javascript.svg'
-import viteLogo from './assets/vite.svg'
-import { setupCounter } from './counter.js'
+import { getEvents } from './api.js';
 
-document.querySelector('#app').innerHTML = `
-<section id="center">
-  <div class="hero">
-    <img src="${heroImg}" class="base" width="170" height="179">
-    <img src="${javascriptLogo}" class="framework" alt="JavaScript logo"/>
-    <img src="${viteLogo}" class="vite" alt="Vite logo" />
-  </div>
-  <div>
-    <h1>Get started</h1>
-    <p>Edit <code>src/main.js</code> and save to test <code>HMR</code></p>
-  </div>
-  <button id="counter" type="button" class="counter"></button>
-</section>
+// 1. Select the empty container from your HTML
+const eventGrid = document.querySelector('.event-grid');
 
-<div class="ticks"></div>
+// 2. Create the function that builds the cards
+async function displayEvents() {
+    const events = await getEvents(); 
 
-<section id="next-steps">
-  <div id="docs">
-    <svg class="icon" role="presentation" aria-hidden="true"><use href="/icons.svg#documentation-icon"></use></svg>
-    <h2>Documentation</h2>
-    <p>Your questions, answered</p>
-    <ul>
-      <li>
-        <a href="https://vite.dev/" target="_blank">
-          <img class="logo" src="${viteLogo}" alt="" />
-          Explore Vite
-        </a>
-      </li>
-      <li>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-          <img class="button-icon" src="${javascriptLogo}" alt="">
-          Learn more
-        </a>
-      </li>
-    </ul>
-  </div>
-  <div id="social">
-    <svg class="icon" role="presentation" aria-hidden="true"><use href="/icons.svg#social-icon"></use></svg>
-    <h2>Connect with us</h2>
-    <p>Join the Vite community</p>
-    <ul>
-      <li><a href="https://github.com/vitejs/vite" target="_blank"><svg class="button-icon" role="presentation" aria-hidden="true"><use href="/icons.svg#github-icon"></use></svg>GitHub</a></li>
-      <li><a href="https://chat.vite.dev/" target="_blank"><svg class="button-icon" role="presentation" aria-hidden="true"><use href="/icons.svg#discord-icon"></use></svg>Discord</a></li>
-      <li><a href="https://x.com/vite_js" target="_blank"><svg class="button-icon" role="presentation" aria-hidden="true"><use href="/icons.svg#x-icon"></use></svg>X.com</a></li>
-      <li><a href="https://bsky.app/profile/vite.dev" target="_blank"><svg class="button-icon" role="presentation" aria-hidden="true"><use href="/icons.svg#bluesky-icon"></use></svg>Bluesky</a></li>
-    </ul>
-  </div>
-</section>
+    eventGrid.innerHTML = ""; 
+    
 
-<div class="ticks"></div>
-<section id="spacer"></section>
-`
+    events.forEach(function(event) {
 
-setupCounter(document.querySelector('#counter'))
+        const dateObj = new Date(event.date);
+        const formattedDate = dateObj.toDateString().toUpperCase(); 
+
+        const formattedPrice = event.price === 0 ? "Free" : "LKR " + event.price;
+
+        const remainingSeats = event.seatsTotal - event.seatsBooked;
+
+        const cardHTML = `
+            <article class="event-card">
+                <div class="card-top bg-${event.category.toLowerCase()}">
+                    <span class="badge">${event.category}</span>
+                    <button class="heart-btn">0</button>
+                </div>
+                <div class="card-bottom">
+                    <p class="event-date">${formattedDate}</p>
+                    <h3>${event.title}</h3>
+                    <p class="event-location">${event.venue}, ${event.city}</p>
+                    <div class="card-footer">
+                        <span class="price"><strong>${formattedPrice}</strong></span>
+                        <span class="seats">${remainingSeats} seats left</span>
+                    </div>
+                </div>
+            </article>`;
+        eventGrid.innerHTML += cardHTML;
+    });
+}
+
+// 3. Run the function when the page loads
+displayEvents();
