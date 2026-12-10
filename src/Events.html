@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel ="stylesheet" href ="style.css">
+    <title>EventHub-events</title>
+
+</head>
+<body>
+       <header>
+        <div class="header-logo">
+            <h1 class="logo">EventHub</h1>
+        </div>
+    <nav class="navbar">
+        <ul>
+        <li><a href="Events.html">Events</a></li>
+        <li><a href="#">MyBookings</a></li>
+        <li><a href="#">Favourites</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <main class="event-page-main">
+       
+    <section class="categories-section">
+        <div class="page-header">
+        <h1>All events</h1>
+        <p>Workshops, concerts and meetups happening across Sri Lanka.</p>
+            </div>
+        <form class="filter-bar">
+            <div class="filter-group">
+            <label>Search </label>
+            <input type="text" placeholder="Search events"></label>
+            </div>
+            <div class="filter-group">
+            <label>Category</label> 
+                <select>
+                    <option>All categories</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+            <label>City </label>
+                <select>
+                    <option>All cities</option>
+                </select>
+            </div>
+            <div class="filter-group">
+            <label>Date</label> 
+                <select>
+                    <option>Any time</option>
+                </select>
+            </div>
+
+            <button type="button" class="btn-filter">Clear filters</button>
+        </div>
+        </form>
+
+        <div class="event-header">
+            <p><strong>9 events found</strong></p>
+            <div class="sort-group">
+            <label>Sort by </label>
+                <select>
+                    <option>Date: soonest</option>
+                </select>  
+            </div> 
+        </div>
+
+    
+        <div class="event-grid">
+        <article class="event-card">
+            <div class="card-top bg-tech">
+                <span class="badge">Tech</span>
+                <button></button>
+            </div>
+            <div class="card-bottom">
+                <p class="event-date">FRI, 12 DEC · 6:00 PM</p>
+                <h3>React Colombo Meetup</h3>
+                <p class="event-location">Trace Expert City, Colombo</p>
+                <div class="card-footer">
+                    <span class="price"><strong>LKR 1,500</strong></span>
+                    <span class="seats">48 seats left</span>
+                </div>
+            </div>
+        </article>
+
+           <article class="event-card">
+            <div class="card-top bg-workshop">
+                <span class="badge">Workshop</span>
+                <button></button>
+            </div>
+            <div class="card-bottom">
+                <p class="event-date">SAT, 13 DEC · 7:00 AM</p>
+                <h3>Galle Fort Photo Walk</h3>
+                <p class="event-location">Clock Tower,Galle Fort</p>
+                <div class="card-footer">
+                    <span class="price"><strong>LKR 2,500</strong></span>
+                    <span class="seats">Only 6 seats left</span>
+                </div>
+            </div>
+        </article>
+
+            <article class="event-card">
+            <div class="card-top bg-music">
+                <span class="badge">Music</span>
+                <button></button>
+            </div>
+            <div class="card-bottom">
+                <p class="event-date">SAT, 13 DEC · 7:30 PM</p>
+                <h3>Kandy Drummers Live </h3>
+                <p class="event-location">Lakeside Hall, Kandy </p>
+                <div class="card-footer">
+                    <span class="price"><strong>LKR 3,000</strong></span>
+                    <span class="seats">120 seats left</span>
+                </div>
+            </div>
+        </article>
+
+           <article class="event-card">
+            <div class="card-top bg-business">
+                <span class="badge">Business</span>
+                <button></button>
+            </div>
+            <div class="card-bottom">
+                <p class="event-date">TUE, 16 DEC · 6:30 PM</p>
+                <h3>Startup Pitch Night </h3>
+                <p class="event-location">Innovation Hub, Colombo 03</p>
+                <div class="card-footer">
+                    <span class="price"><strong>Free</strong></span>
+                    <span class="seats">Sold out</span>
+                </div>
+            </div>
+        </article>
+
+            <article class="event-card">
+            <div class="card-top bg-workshop">
+                <span class="badge">Workshop</span>
+                <button></button>
+            </div>
+            <div class="card-bottom">
+                <p class="event-date">SAT, 20 DEC · 10:00 AM</p>
+                <h3>Startup Pitch Night </h3>
+                <p class="event-location">Watercolour for Beginners</p>
+                <div class="card-footer">
+                    <span class="price"><strong>LKR 3,500</strong></span>
+                    <span class="seats">14 seats left</span>
+                </div>
+            </div>
+        </article>
+
+            <article class="event-card">
+            <div class="card-top bg-food">
+                <span class="badge">Food</span>
+                <button></button>
+            </div>
+            <div class="card-bottom">
+                <p class="event-date">SUN, 21 DEC · 4:00 PM</p>
+                <h3>Jaffna Food Festival</h3>
+                <p class="event-location">Old Park, Jaffna</p>
+                <div class="card-footer">
+                    <span class="price"><strong>LKR 500</strong></span>
+                    <span class="seats">300 seats left</span>
+                </div>
+            </div>
+        </article>
+        <article class="event-card">
+            <div class="card-top bg-tech">
+                <span class="badge">Tech</span>
+                <button></button>
+            </div>
+            <div class="card-bottom">
+                <p class="event-date">WED, 24 DEC · 6:00 PM</p>
+                <h3>Node.js Study Group</h3>
+                <p class="event-location">WSO2 Auditorium, Colombo 03</p>
+                <div class="card-footer">
+                    <span class="price"><strong>Free</strong></span>
+                    <span class="seats">30 seats left</span>
+                </div>
+            </div>
+        </article>
+        
+        <article class="event-card">
+            <div class="card-top bg-music">
+                <span class="badge">Music</span>
+                <button></button>
+            </div>
+            <div class="card-bottom">
+                <p class="event-date">SAT, 27 DEC · 5:30 PM</p>
+                <h3>Sunset Jazz on the Beach</h3>
+                <p class="event-location">Unawatuna Beach, Galle</p>
+                <div class="card-footer">
+                    <span class="price"><strong>LKR 4,000</strong></span>
+                    <span class="seats">only 9 seats left</span>
+                </div>
+            </div>
+        </article>
+        <article class="event-card">
+            <div class="card-top bg-workshop">
+                <span class="badge">Workshop</span>
+                <button></button>
+            </div>
+            <div class="card-bottom">
+                <p class="event-date">SUN, 28 DEC · 9:00 AM</p>
+                <h3>Pottery Weekend</h3>
+                <p class="event-location">Hill Studio, Kandy</p>
+                <div class="card-footer">
+                    <span class="price"><strong>LKR 5,000</strong></span>
+                    <span class="seats">10 seats left</span>
+                </div>
+            </div>
+        </article>
+    </div>
+</section>
+
+         <nav class="pagination">
+            <button class="active">1</button>
+            <button>2</button>
+            <button>Next &rarr;</button>
+        </nav>
+        </main>
+    <script type="module" src="./src/main.js"></script>
+    <footer>
+        <p>&copy;2026 EventHub. A DotTech Siftware Training project</p>
+    </footer>
+</body>
+</html>
