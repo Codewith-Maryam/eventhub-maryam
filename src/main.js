@@ -6,7 +6,15 @@ const eventGrid = document.querySelector('.event-grid');
 
 // 2. Create the function that builds the cards
 async function displayEvents() {
+     eventGrid.innerHTML = "<p style='text-align:center; padding: 20px;'>Loading events...</p>";
+
+    try {
     const events = await getEvents(); 
+
+    if (events.length === 0) {
+            eventGrid.innerHTML = "<p style='text-align:center; padding: 20px;'>No events found.</p>";
+            return;
+        }
 
     eventGrid.innerHTML = ""; 
     
@@ -38,6 +46,11 @@ async function displayEvents() {
             </article>`;
         eventGrid.innerHTML += cardHTML;
     });
+
+    } catch (error) {
+        // 4. SHOW ERROR STATE (If API is down)
+        eventGrid.innerHTML = "<p style='text-align:center; padding: 20px; color: red;'>Error loading events. Please try again later.</p>";
+    }
 }
 
 // 3. Run the function when the page loads

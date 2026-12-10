@@ -109,3 +109,13 @@ I am worried about making mistakes, facing difficult coding problems, and not kn
 - Added the "api" script to package.json and ran the server successfully.
 - Created api.js with three function: getEvents.
 - Rendered the events dynamically onto the Events.html page using JavaScript. 
+
+# DAY 9
+# Learned 
+- Studied JavaScript Promises.
+- Learned about asynchronous JavaScript.
+- Understood async and await.
+- Studied the Fetch API.
+- Learned about error handling using try...catch.
+- Learned about the JavaScript Event Loop.
+- Add functions of getEvent(id),createBooking, with error handling
