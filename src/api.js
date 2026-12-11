@@ -7,7 +7,7 @@ export async function getEvents() {
         return await response.json();
     } catch (error) {
         console.error("Error in getEvents:", error);
-        return [];
+        throw error;
     }
 }
 export async function getEvent(id) {

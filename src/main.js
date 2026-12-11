@@ -1,57 +1,51 @@
-import './style.css'
+import './style.css';
 import { getEvents } from './api.js';
-
-// 1. Select the empty container from your HTML
+import { filterEvents } from './filter.js';
+import { createEventCard } from './render.js';
 const eventGrid = document.querySelector('.event-grid');
 
-// 2. Create the function that builds the cards
+let allEvents = [];
+
+function renderCards(eventsToRender) {
+    eventGrid.innerHTML = ""; // Clear the grid
+    eventsToRender.forEach(function(event) {
+        const card = createEventCard(event);
+        eventGrid.appendChild(card);
+    });
+}
 async function displayEvents() {
-     eventGrid.innerHTML = "<p style='text-align:center; padding: 20px;'>Loading events...</p>";
+    eventGrid.innerHTML = "<p style='text-align:center; padding: 20px;'>Loading events...</p>";
 
     try {
-    const events = await getEvents(); 
+        allEvents = await getEvents(); 
 
-    if (events.length === 0) {
+        if (allEvents.length === 0) {
             eventGrid.innerHTML = "<p style='text-align:center; padding: 20px;'>No events found.</p>";
             return;
         }
 
-    eventGrid.innerHTML = ""; 
-    
-
-    events.forEach(function(event) {
-
-        const dateObj = new Date(event.date);
-        const formattedDate = dateObj.toDateString().toUpperCase(); 
-
-        const formattedPrice = event.price === 0 ? "Free" : "LKR " + event.price;
-
-        const remainingSeats = event.seatsTotal - event.seatsBooked;
-
-        const cardHTML = `
-            <article class="event-card">
-                <div class="card-top bg-${event.category.toLowerCase()}">
-                    <span class="badge">${event.category}</span>
-                    <button class="heart-btn">0</button>
-                </div>
-                <div class="card-bottom">
-                    <p class="event-date">${formattedDate}</p>
-                    <h3>${event.title}</h3>
-                    <p class="event-location">${event.venue}, ${event.city}</p>
-                    <div class="card-footer">
-                        <span class="price"><strong>${formattedPrice}</strong></span>
-                        <span class="seats">${remainingSeats} seats left</span>
-                    </div>
-                </div>
-            </article>`;
-        eventGrid.innerHTML += cardHTML;
-    });
+        renderCards(allEvents); // Render all 20 events 
 
     } catch (error) {
-        // 4. SHOW ERROR STATE (If API is down)
-        eventGrid.innerHTML = "<p style='text-align:center; padding: 20px; color: red;'>Error loading events. Please try again later.</p>";
+        eventGrid.innerHTML = "<p style='text-align:center; padding: 20px; color: red;'>Error loading events.</p>";
     }
 }
+const filterForm = document.getElementById("filter-form");
 
-// 3. Run the function when the page loads
+filterForm.addEventListener("submit", function(event) {
+    event.preventDefault(); 
+    
+    // Grab the values from the HTML
+    const searchText = document.getElementById("search-input").value;
+    const category = document.getElementById("category-select").value;
+    const city = document.getElementById("city-select").value;
+
+    // Filter the events using your filter.js logic
+    const filtered = filterEvents(allEvents, searchText, category, city);
+
+    // Re-render only the filtered events
+    renderCards(filtered);
+});
+
+
 displayEvents();

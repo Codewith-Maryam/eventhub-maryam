@@ -119,3 +119,15 @@ I am worried about making mistakes, facing difficult coding problems, and not kn
 - Learned about error handling using try...catch.
 - Learned about the JavaScript Event Loop.
 - Add functions of getEvent(id),createBooking, with error handling
+
+# DAY 10
+# Learned 
+- Studied JavaScript modules.
+- Learned about import and export statements.
+- Understood the difference between static and dynamic imports.
+- Learned that top-level this is undefined inside a module.
+- Understood how module scripts execute after HTML processing.
+- Learned about debugging with Chrome DevTools.
+- W2-04 (Filters): Connected the Search bar, Category, and City filters to my UI.
+- I created a filterEvents function in filter.js that uses the .filter() method. 
+- Builded function of Favourites saved in localStorage

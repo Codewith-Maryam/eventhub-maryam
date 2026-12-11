@@ -4,11 +4,68 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>cd-eventhub</title>
+    <title>EventHub</title>
   </head>
   <body>
-    <div class="event-grid"></div>
-    <div id="app"></div>
+    <header>
+        <div class="header-logo">
+            <h1 class="logo">EventHub</h1>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#">Events</a></li>
+                <li><a href="#">MyBookings</a></li>
+                <li><a href="#">Favourites</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="event-page-main">
+        <section class="categories-section">
+            <div class="page-header">
+                <h1>All events</h1>
+                <p>Workshops, concerts and meetups happening across Sri Lanka.</p>
+            </div>
+            <form class="filter-bar" id="filter-form">
+                <div class="filter-group">
+                    <label>Search</label>
+                    <input id="search-input" type="text" placeholder="Search events">
+                </div>
+                <div class="filter-group">
+                    <label>Category</label> 
+                    <select id="category-select">
+                        <option value="All">All categories</option>
+                        <option value="Tech">Tech</option>
+                        <option value="Music">Music</option>
+                        <option value="Workshop">Workshop</option>
+                        <option value="Food">Food</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>City</label>
+                    <select id="city-select">
+                        <option value="All">All cities</option>
+                        <option value="Colombo">Colombo</option>
+                        <option value="Kandy">Kandy</option>
+                        <option value="Galle">Galle</option>
+                        <option value="Galle">Kegalle</option>
+                        <option value="Galle">Mawanella</option>
+                        <option value="Jaffna">Jaffna</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Date</label> 
+                    <select>
+                        <option>Any time</option>
+                    </select>
+                </div>
+                <button id="find-event-btn" type="submit" class="btn-filter">Find events</button>
+            </form>
+            <div class="event-grid">
+                
+            </div>
+        </section>
+    </main>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
