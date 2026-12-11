@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "React Colombo Meetup",
+      "category": "Tech",
+      "city": "Colombo",
+      "venue": "Trace Expert City",
+      "date": "2026-12-12T18:00:00+05:30",
+      "price": 1500,
+      "seatsTotal": 80,
+      "seatsBooked": 32
+    },
+    {
+      "id": "2",
+      "title": "Galle Fort Photo Walk",
+      "category": "Workshop",
+      "city": "Galle",
+      "venue": "Clock Tower",
+      "date": "2026-12-13T07:00:00+05:30",
+      "price": 2500,
+      "seatsTotal": 20,
+      "seatsBooked": 14
+    },
+    {
+      "id": "3",
+      "title": "Kandy Drummers Live",
+      "category": "Music",
+      "city": "Kandy",
+      "venue": "Lakeside Hall",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 3000,
+      "seatsTotal": 150,
+      "seatsBooked": 30
+    },
+    {
+      "id": "4",
+      "title": "Node.js Study Group",
+      "category": "Tech",
+      "city": "Colombo",
+      "venue": "WSO2 Auditorium",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 0,
+      "seatsTotal": 50,
+      "seatsBooked": 30
+    },
+    {
+      "id": "5",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "6",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "7",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "8",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "9",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "10",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "11",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "12",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "13",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "14",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "15",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "16",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "17",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "18",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 300,
+      "seatsTotal": 1500,
+      "seatsBooked": 300
+    },
+    {
+      "id": "19",
+      "title": "Colombo Food Festival",
+      "category": "Food",
+      "city": "Colombo",
+      "venue": "Old Park",
+      "date": "2026-12-22T19:30:00+05:30",
+      "price": 500,
+      "seatsTotal": 150,
+      "seatsBooked": 50
+    },
+    {
+      "id": "20",
+      "title": "KANDY Food Festival",
+      "category": "Food",
+      "city": "Kandy",
+      "venue": "Old Park",
+      "date": "2026-12-15T19:30:00+05:30",
+      "price": 3000,
+      "seatsTotal": 150,
+      "seatsBooked": 80
+    }
+
+  ]
+}
+
+ 

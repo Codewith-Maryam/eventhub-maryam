@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel ="stylesheet" href ="style.css">
+    <title>EventHub-events</title>
+
+</head>
+<body>
+       <header>
+        <div class="header-logo">
+            <h1 class="logo">EventHub</h1>
+        </div>
+    <nav class="navbar">
+        <ul>
+        <li><a href="/.html">Events</a></li>
+        <li><a href="#">MyBookings</a></li>
+        <li><a href="#">Favourites</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <main class="event-page-main">
+       
+    <section class="categories-section">
+        <div class="page-header">
+        <h1>All events</h1>
+        <p>Workshops, concerts and meetups happening across Sri Lanka.</p>
+            </div>
+        <form class="filter-bar" id="filter-form">
+    <div class="filter-group">
+        <label>Search</label>
+        <input id="search-input" type="text" placeholder="Search events">
+    </div>
+    <div class="filter-group">
+        <label>Category</label> 
+        <select id="category-select">
+            <option value="All">All categories</option>
+            <option value="Tech">Tech</option>
+            <option value="Music">Music</option>
+            <option value="Workshop">Workshop</option>
+            <option value="Business">Business</option>
+            <option value="Food">Food</option>
+        </select>
+    </div>
+    <div class="filter-group">
+        <label>City</label>
+        <select id="city-select">
+            <option value="All">All cities</option>
+            <option value="Colombo">Colombo</option>
+            <option value="Kandy">Kandy</option>
+            <option value="Galle">Galle</option>
+            <option value="Jaffna">Jaffna</option>
+        </select>
+    </div>
+    <div class="filter-group">
+        <label>Date</label> 
+        <select>
+            <option>Any time</option>
+        </select>
+    </div>
+
+            <button id="btn-filter" type="button" class="btn-filter">Clear filters</button>
+        </div>
+        </form>
+
+        <div class="event-header">
+            <p><strong>9 events found</strong></p>
+            <div class="sort-group">
+            <label>Sort by </label>
+                <select>
+                    <option>Date: soonest</option>
+                </select>  
+            </div> 
+        </div>
+        <div class="event-grid"></div>
+</section>
+
+         <nav class="pagination">
+            <button class="active">1</button>
+            <button>2</button>
+            <button>Next &rarr;</button>
+        </nav>
+        </main>
+    <script type="module" src="./src/main.js"></script>
+    <footer>
+        <p>&copy;2026 EventHub. A DotTech Siftware Training project</p>
+    </footer>
+</body>
+</html>
